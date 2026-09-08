@@ -1,0 +1,16 @@
+python-interpreter-path = "backend/venv/Scripts/python.exe"
+search-path = [
+  "backend"
+]
+disable-type-errors-in-ide = true
+project-excludes = [
+  "**/__pyrefly_virtual__/**",
+  "**/inmemory/**",
+  "**/test_*.py",
+  "**/update_*.py",
+  "**/reduce_*.py",
+  "**/add_*.py",
+  "**/check_*.py",
+  "**/verify_*.py",
+  "**/seed.py"
+]

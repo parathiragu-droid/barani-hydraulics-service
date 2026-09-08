@@ -1,0 +1,134 @@
+:root {
+  /* Industrial SaaS Enterprise Design System - Barani Hydraulics */
+  --bg-page: radial-gradient(circle at 50% 0%, #ffffff 0%, #f8fafc 100%);
+  --bg-card: #ffffff;
+  --bg-surface-elevated: #ffffff;
+  --bg-header: #0f172a;
+  --bg-dark-surface: #0b192c;
+  
+  --border-light: #e2e8f0;
+  --border-aqua: #bae6fd;
+  --border-highlight: #0284c7;
+  --border-subtle: #cbd5e1;
+  
+  --text-heading-dark: #0f172a;
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Industrial Corporate Blue & Cyan Accents */
+  --accent-aqua: #0284c7;
+  --accent-aqua-light: #38bdf8;
+  --accent-aqua-dark: #0369a1;
+  --accent-aqua-bg: #f0f9ff;
+
+  /* Industrial Slate / Steel Accents */
+  --accent-slate: #1e293b;
+  --accent-slate-dark: #0f172a;
+
+  /* Status System Colors */
+  --status-new-bg: #e0f2fe; --status-new-text: #0284c7; --status-new-border: #38bdf8;
+  --status-accepted-bg: #e0e7ff; --status-accepted-text: #4338ca; --status-accepted-border: #818cf8;
+  --status-scheduled-bg: #fef3c7; --status-scheduled-text: #b45309; --status-scheduled-border: #f59e0b;
+  --status-progress-bg: #ffedd5; --status-progress-text: #c2410c; --status-progress-border: #f97316;
+  --status-completed-bg: #dcfce7; --status-completed-text: #15803d; --status-completed-border: #22c55e;
+  --status-closed-bg: #f1f5f9; --status-closed-text: #475569; --status-closed-border: #94a3b8;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Layout Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  
+  /* Modern Multi-Layered Shadows */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 16px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 16px 36px -4px rgba(15, 23, 42, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+  --shadow-glow-blue: 0 4px 20px rgba(2, 132, 199, 0.3);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  zoom: 0.95;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-heading-dark);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Technical Grid Pattern Utility */
+.bg-tech-grid {
+  background-image: radial-gradient(rgba(2, 132, 199, 0.15) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom Sleek Industrial Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0284c7;
+}
+
+/* Animations */
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulseSubtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.02); }
+}
+
+.animate-entrance {
+  animation: slideUpFade 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  border-radius: var(--radius-md);
+}

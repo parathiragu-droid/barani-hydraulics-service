@@ -1,0 +1,3 @@
+@echo off
+echo Starting Barani Hydraulics Frontend...
+npm run dev
